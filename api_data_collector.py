@@ -10,3 +10,4 @@ if response.status_code ==200:
 
     with open('file3.json', 'w') as j:
         json.dump(data, j, indent=4, sort_keys=True,)
+        print("Data saved to file")
